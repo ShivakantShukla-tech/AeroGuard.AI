@@ -132,7 +132,7 @@ flowchart TD
 | `analyzer.py` | Terminal CLI version of RUL + SHAP + Gemini checklist for Engine `#34` |
 | `engine_model.pkl` | Pre-trained XGBoost model artifact |
 | `useful_sensors.pkl` | Saved feature list (`17` features) required by `engine_model.pkl` |
-| `requirements.txt` | Pinned Python dependencies (`streamlit==1.68.0`, `xgboost==3.4.1`, `shap==0.54.1`, etc.) |
+| `requirements.txt` | Python dependencies required to run and deploy the project (`streamlit>=1.68.0`, `xgboost`, `shap`, `plotly`, `google-genai`, etc.) |
 | `assets/banner.jpg` | Project hero banner graphic |
 | `*_FD001..4.txt` | NASA C-MAPSS train, test, and ground-truth RUL files |
 
