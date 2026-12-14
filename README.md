@@ -210,5 +210,5 @@ flowchart TD
 
 ## 👥 Team Members
 
-- **Aditya**
 - **Shivakant Shukla**
+- **Aditya**
